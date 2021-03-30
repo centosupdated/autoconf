@@ -6,7 +6,7 @@
 Summary:    A GNU tool for automatically configuring source code
 Name:       autoconf
 Version:    2.69
-Release:    27%{?dist}
+Release:    28%{?dist}
 License:    GPLv2+ and GFDL
 Source0:    http://ftpmirror.gnu.org/autoconf/autoconf-%{version}.tar.xz
 Source1:    config.site
@@ -14,6 +14,7 @@ Source2:    autoconf-init.el
 URL:        http://www.gnu.org/software/autoconf/
 
 Patch1:     autoconf-2.69-perl-5.22-autoscan.patch
+Patch2:     autoconf-2.69-backport-runstatedir-option.patch
 
 BuildArch:  noarch
 
@@ -135,6 +136,10 @@ fi
 
 
 %changelog
+* Tue May 26 2020 Patrik Novotný <panovotn@redhat.com> - 2.69-28
+- Backport --runstatedir option to configure 
+  Resolves: RHZB#1831941
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 2.69-27
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
