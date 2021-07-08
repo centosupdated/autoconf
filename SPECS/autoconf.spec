@@ -6,7 +6,7 @@
 Summary:    A GNU tool for automatically configuring source code
 Name:       autoconf
 Version:    2.69
-Release:    28%{?dist}.0.1
+Release:    29%{?dist}
 License:    GPLv2+ and GFDL
 Source0:    http://ftpmirror.gnu.org/autoconf/autoconf-%{version}.tar.xz
 Source1:    config.site
@@ -135,12 +135,9 @@ fi
 
 
 %changelog
-* Thu Jun 03 2021 Carl George <carl@redhat.com> - 2.69-28.0.1
-- Manually revert 2.69-28 with positive release bump rhbz#1956598
-
-* Tue May 26 2020 Patrik Novotný <panovotn@redhat.com> - 2.69-28
-- Backport --runstatedir option to configure 
-  Resolves: RHZB#1831941
+* Mon Jun 28 2021 Honza Horak <hhorak@redhat.com> - 2.69-29
+- Bump release number to avoid installing reverted RPM in CStream
+  Resolves: #1956598
 
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 2.69-27
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
